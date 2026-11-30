@@ -1,0 +1,5 @@
+entity type Alarm schema name "ALRM" {
+  label: string
+  time: string
+  enabled: boolean
+}

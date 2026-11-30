@@ -1,0 +1,6 @@
+node_modules
+.DS_Store
+gen/
+.fingerprints.txt
+jsconfig.json
+*.log
